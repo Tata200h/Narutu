@@ -1,0 +1,372 @@
+
+
+:root{--primaycolor:#ffa127;
+      --secondarycolor:#f8a444fb;
+      --lighcolor:#ffffff;
+      --bgcolor-1:#171a1c;
+      --bgcolor:#22282a;
+
+      --padding:8%;
+}
+
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+html {
+    font-family: "Josefin Sans", sans-serif;
+    font-size:16px;
+    color: var(--lighcolor);
+}
+
+.home {
+    width: 100%;
+    height:100vh ;
+    background-color: var(--bgcolor-1);
+    display: flex;
+    flex-direction: column;
+}
+
+span {
+     color: var(--primaycolor);
+}
+
+h2 {
+    font-size: 2.2rem;
+    letter-spacing: 0.12rem;
+    cursor: pointer;
+}
+
+nav {
+     padding-top: 2.8rem;
+     padding-left: var(--padding);
+     padding-right: var(--padding);
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+
+nav ul li {
+          list-style-type: none;
+          display: inline-block;
+          margin: 0.8rem 1.5rem;
+}
+
+nav ul li a {
+            color: var(--lighcolor);
+            text-decoration: none;
+            text-transform: capitalize;
+            transition: 0.4s;
+}
+
+nav ul li a:hover{
+                 color: var(--primaycolor);
+}
+
+.btn{
+    background-color: var(--primaycolor);
+    color: var(--lighcolor);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.8rem 1.87rem;
+    border-radius: 30px;
+    border: 2px solid transparent;
+    transition: 0.4s;
+    margin-right: 250px;
+}
+
+.btn:hover {
+           background-color: transparent;
+           border: 2px solid var(--primaycolor);
+}
+.content {
+         flex-grow: 1;
+         padding:0 var(--padding) ;
+         display: flex;
+         align-items: center;
+         justify-content: space-between;
+}
+
+content-texts {
+    position: relative;
+    bottom: 70px;
+}
+
+
+
+h6 {
+    font-size: 1.5rem;
+    margin-bottom: 3.5rem;
+}
+
+h4 {
+    font-size: 1.25rem;
+    letter-spacing: 0.12rem;
+    color: var(--secondarycolor);
+}
+
+.Social {
+    margin-top: 3.5rem;
+}
+
+.Social a{
+    text-decoration: none;
+}
+
+.Social img {
+    margin-right: 3.5rem;
+    width: 5rem;
+    transition:0.4s;
+}
+
+.Social img:hover {
+    transform: scale(1.3);
+}
+
+.content-imges {
+    
+    width: 45%;
+    height: 90%;
+    position: relative;
+    justify-content: space-between;
+   align-self: flex-end;
+}
+
+.content-imges img {
+    padding-top: 50px;
+    position: absolute;
+    bottom: 0;
+    transition: bottom 1s, left 1s;
+    width: 100%;
+    height: 100%;
+    margin-left:30%;
+    left: 2%;
+    transform: translatex(-45%);
+}
+.content-imges:hover .pic {
+    left: 10%;
+}
+
+#menu{
+    display: none;
+    position: relative;
+    appearance: none;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    user-select:none;
+}
+
+#menu span{
+    display: block;
+    width: 33px;
+    height: 4px;
+    background-color: var(--primaycolor);
+    border-radius: 6px;
+    transform-origin: 0 0;
+    transition: 0.4s;
+  margin-bottom: 5px;  
+}
+
+#menu.is-active span:nth-child(1){
+    transform: translate(0px, -2px) rotate(45deg);
+}
+#menu.is-active span:nth-child(2){
+    opacity: 0;
+    transform: translateX(15px);
+}
+
+#menu.is-active span:nth-child(3){
+    transform: translate(-3px, 3px) rotate(-45deg);
+}
+
+#menu.is-active span{
+    background-color:var(--primaycolor)
+}
+
+
+/* الأساسيات: إعدادات عامة للتصميم */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+/* تصميم عام باستخدام وحدات نسبية */
+.container {
+    width: 90vw;   /* 90% من عرض الشاشة */
+    height: 80vh;  /* 80% من ارتفاع الشاشة */
+    margin: 0 auto; /* توسيط المحتوى */
+    padding: 2rem;  /* حشو مرن */
+}
+
+h1 {
+    font-size: 5vw;  /* 5% من عرض الشاشة */
+}
+
+p {
+    font-size: 2em; /* وحدة em تتناسب مع حجم الخط الأب */
+    line-height: 1.5;
+}
+
+/* Media Queries لتصميم الأجهزة المختلفة */
+
+/* الأجهزة الصغيرة (الهواتف) */
+@media screen and (max-width: 375px) {
+    .container {
+        width: 100vw;  /* عرض الشاشة بالكامل */
+        padding: 1rem;
+    }
+
+  
+    h1 {
+        font-size: 8vw; /* حجم خط أكبر على الشاشات الصغيرة */
+    }
+
+    p {
+        font-size: 1.5em;  /* تصغير حجم الخط على الأجهزة الصغيرة */
+    }
+}
+
+/* الأجهزة المتوسطة (الأجهزة اللوحية) */
+@media screen and (max-width: 768px) {
+    .container {
+        width: 100vw; /* عرض الشاشة بنسبة 90% */
+    }
+
+    h1 {
+        font-size: 6vw; /* حجم خط متوسط للأجهزة اللوحية */
+    }
+}
+
+/* الأجهزة الكبيرة (الشاشات الكبيرة أو الأجهزة المكتبية) */
+@media screen and (min-width: 1024px) {
+    .container {
+        width: 100vw; /* عرض الشاشة بنسبة 80% */
+        padding: 3rem; /* حشو أكبر */
+    }
+
+    h1 {
+        font-size: 3vw; /* حجم خط صغير للشاشات الكبيرة */
+    }
+}
+
+/* لتوافق مع الشاشات الكبيرة جدًا */
+@media screen and (min-width: 1440px) {
+    .container {
+        width: 100vw;  /* عرض الشاشة بنسبة 70% */
+    }
+
+    h1 {
+        font-size: 2.5vw; /* حجم خط أكبر للشاشات الكبيرة جدًا */
+    }
+}
+
+
+
+@media screen and (max-width:575px) {
+    
+    :root{
+    
+        --padding:1.5rem;
+    }
+
+    h4{
+        margin-top: -200px;
+        font-size: 26px;
+    }
+    html{
+        font-size: 13px;
+    }
+
+.home .content-imges{
+    display: none;
+}
+
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 82px;
+    padding-top: 0;
+    background-color: var(--bgcolor-1);
+    border-bottom: 1px solid var(--bgcolor-1);
+    z-index: 100;
+}
+
+nav > a{
+    display: none;
+}
+
+
+nav ul {
+    display:none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+  background: var(--bgcolor-1);
+}
+
+nav ul.is-active{
+    display: block;
+}
+
+nav ul li{
+    display:block;
+    text-align: center;
+    margin: 50px;
+}
+
+.content-texts{
+    bottom: 0;
+}
+
+.Social{
+    margin-top: 70px;
+}
+
+h3{
+    margin-top: 70px;
+}
+
+
+#menu{
+    background-color: #171a1c;
+    display: block;
+}
+
+.b{
+    background-color: var(--primaycolor);
+    color: var(--lighcolor);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.8rem 1.87rem;
+    border-radius: 30px;
+    border: 3px solid transparent;
+    transition: 0.4s;
+    align-items: center;
+    
+}
+
+.Social img {
+    
+    margin-right:1rem;
+    width: 4rem;
+    transition:0.4s;
+}
+
+.Social img:hover {
+    transform: scale(1.2);
+}
+
+
+}
